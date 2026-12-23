@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {FormControl, FormsModule, ReactiveFormsModule} from '@angular/forms';
 import {MatTooltipModule} from '@angular/material/tooltip';
 import {MatButtonModule} from '@angular/material/button';
@@ -18,6 +18,7 @@ import { MatCheckboxModule } from '@angular/material/checkbox';
     MatButtonModule,
     MatTooltipModule, MatCardModule, MatInputModule, MatCheckboxModule
   ],
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './tooltips.component.html',
 })
 export class AppTooltipsComponent {

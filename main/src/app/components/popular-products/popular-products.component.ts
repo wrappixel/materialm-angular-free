@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { MaterialModule } from '../../material.module';
 import { MatMenuModule } from '@angular/material/menu';
 import { MatButtonModule } from '@angular/material/button';
@@ -67,6 +67,7 @@ const ELEMENT_DATA: productsData[] = [
         MatProgressBarModule,
         NgScrollbarModule
     ],
+    changeDetection: ChangeDetectionStrategy.Eager,
     templateUrl: './popular-products.component.html',
 })
 export class AppPopularProductsComponent {

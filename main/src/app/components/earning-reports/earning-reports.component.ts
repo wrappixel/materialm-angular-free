@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { MaterialModule } from '../../material.module';
 import { TablerIconsModule } from 'angular-tabler-icons';
 
@@ -14,6 +14,7 @@ interface stats {
 @Component({
     selector: 'app-earning-reports',
     imports: [MaterialModule, TablerIconsModule],
+    changeDetection: ChangeDetectionStrategy.Eager,
     templateUrl: './earning-reports.component.html',
 })
 export class AppEarningReportsComponent {

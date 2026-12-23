@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation } from '@angular/core';
+import { Component, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/core';
 import { MaterialModule } from '../../material.module';
 import { AppBlogCardsComponent } from 'src/app/components/blog-card/blog-card.component';
 import { AppSalesProfitComponent } from 'src/app/components/sales-profit/sales-profit.component';
@@ -19,6 +19,7 @@ import { AppEarningReportsComponent } from 'src/app/components/earning-reports/e
     AppEarningReportsComponent
   ],
   templateUrl: './starter.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   encapsulation: ViewEncapsulation.None,
 })
 export class StarterComponent { }

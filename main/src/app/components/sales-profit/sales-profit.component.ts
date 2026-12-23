@@ -1,4 +1,4 @@
-import { Component, ViewChild } from '@angular/core';
+import { Component, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { MaterialModule } from '../../material.module';
 import { TablerIconsModule } from 'angular-tabler-icons';
 
@@ -44,6 +44,7 @@ interface month {
 @Component({
     selector: 'app-sales-profit',
     imports: [MaterialModule, TablerIconsModule, NgApexchartsModule, MatButtonModule],
+    changeDetection: ChangeDetectionStrategy.Eager,
     templateUrl: './sales-profit.component.html',
 })
 export class AppSalesProfitComponent {
@@ -51,9 +52,9 @@ export class AppSalesProfitComponent {
     public salesprofitChart!: Partial<salesprofitChart> | any;
 
     months: month[] = [
-        { value: 'mar', viewValue: 'Sep 2025' },
-        { value: 'apr', viewValue: 'Oct 2025' },
-        { value: 'june', viewValue: 'Nov 2025' },
+        { value: 'mar', viewValue: 'Sep 2026' },
+        { value: 'apr', viewValue: 'Oct 2026' },
+        { value: 'june', viewValue: 'Nov 2026' },
     ];
 
     constructor() {

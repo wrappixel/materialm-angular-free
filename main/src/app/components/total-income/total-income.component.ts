@@ -1,4 +1,4 @@
-import { Component, ViewChild } from '@angular/core';
+import { Component, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { MaterialModule } from '../../material.module';
 import {
     ApexChart,
@@ -41,6 +41,7 @@ export interface totalincomeChart {
     selector: 'app-total-income',
     standalone: true,
     imports: [MaterialModule, NgApexchartsModule, MatButtonModule, TablerIconsModule],
+    changeDetection: ChangeDetectionStrategy.Eager,
     templateUrl: './total-income.component.html',
 })
 export class AppTotalIncomeComponent {

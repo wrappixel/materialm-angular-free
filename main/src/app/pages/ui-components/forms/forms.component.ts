@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { MatButtonModule } from '@angular/material/button';
 import { MatSelectModule } from '@angular/material/select';
@@ -26,6 +26,7 @@ interface Food {
     MatInputModule,
     MatCheckboxModule,
   ],
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './forms.component.html',
 })
 export class AppFormsComponent {

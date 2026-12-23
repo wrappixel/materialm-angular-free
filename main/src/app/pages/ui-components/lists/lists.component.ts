@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { MatCardModule } from '@angular/material/card';
 import { MatListModule } from '@angular/material/list';
 import {MatIconModule} from '@angular/material/icon';
@@ -14,6 +14,7 @@ export interface Section {
 @Component({
   selector: 'app-lists',
   imports: [MatListModule, MatCardModule, DatePipe,MatIconModule, MaterialModule ],
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './lists.component.html',
 })
 export class AppListsComponent {

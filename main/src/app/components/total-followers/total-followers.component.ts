@@ -1,4 +1,4 @@
-import { Component, ViewChild } from '@angular/core';
+import { Component, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { MaterialModule } from '../../material.module';
 import {
     ApexChart,
@@ -36,6 +36,7 @@ export interface totalfollowersChart {
 @Component({
     selector: 'app-total-followers',
     imports: [MaterialModule, NgApexchartsModule, MatButtonModule, TablerIconsModule],
+    changeDetection: ChangeDetectionStrategy.Eager,
     templateUrl: './total-followers.component.html',
 })
 export class AppTotalFollowersComponent {

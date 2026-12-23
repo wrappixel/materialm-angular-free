@@ -1,11 +1,11 @@
 import {
   ApplicationConfig,
-  provideZoneChangeDetection,
   importProvidersFrom,
 } from '@angular/core';
 import {
   provideHttpClient,
   withInterceptorsFromDi,
+  withXhr
 } from '@angular/common/http';
 import { routes } from './app.routes';
 import {
@@ -14,7 +14,7 @@ import {
   withInMemoryScrolling,
 } from '@angular/router';
 import { provideAnimationsAsync } from '@angular/platform-browser/animations/async';
-import { provideClientHydration } from '@angular/platform-browser';
+import { provideClientHydration, withNoIncrementalHydration } from '@angular/platform-browser';
 
 // icons
 import { TablerIconsModule } from 'angular-tabler-icons';
@@ -29,7 +29,6 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 export const appConfig: ApplicationConfig = {
   providers: [
-    provideZoneChangeDetection({ eventCoalescing: true }),
     provideRouter(
       routes,
       withInMemoryScrolling({
@@ -38,8 +37,8 @@ export const appConfig: ApplicationConfig = {
       }),
       withComponentInputBinding()
     ),
-    provideHttpClient(withInterceptorsFromDi()),
-    provideClientHydration(),
+    provideHttpClient(withXhr(), withInterceptorsFromDi()),
+    provideClientHydration(withNoIncrementalHydration()),
     provideAnimationsAsync(),
     importProvidersFrom(
       FormsModule,

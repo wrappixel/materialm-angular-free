@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
 import { MatChipsModule } from '@angular/material/chips';
@@ -21,6 +21,7 @@ interface cardimgs {
   selector: 'app-blog-card',
   standalone: true,
   imports: [MatCardModule, MatChipsModule, TablerIconsModule, MatButtonModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './blog-card.component.html',
 })
 export class AppBlogCardsComponent {
@@ -37,7 +38,7 @@ export class AppBlogCardsComponent {
       views: '9,125',
       category: 'Social',
       comments: 3,
-      date: 'Mon, Dec 2025',
+      date: 'Mon, Dec 2026',
     },
     {
       id: 2,
@@ -49,7 +50,7 @@ export class AppBlogCardsComponent {
       views: '9,125',
       category: 'Gadget',
       comments: 3,
-      date: 'Sun, Dec 2025',
+      date: 'Sun, Dec 2026',
     },
     {
       id: 3,
@@ -60,7 +61,7 @@ export class AppBlogCardsComponent {
       views: '9,125',
       category: 'Health',
       comments: 12,
-      date: 'Sat, Dec 2025',
+      date: 'Sat, Dec 2026',
     },
   ];
 }
